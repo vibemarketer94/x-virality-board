@@ -5534,6 +5534,178 @@
           "best_url": "https://x.com/mvanhorn/status/2127495040343986291"
         }
       }
+    },
+    "2026-12-01": {
+      "accounts": {
+        "itsolelehmann": {
+          "handle": "@itsolelehmann",
+          "name": "Ole Lehmann",
+          "hits": 3,
+          "best": 161169,
+          "total": 179452,
+          "best_url": "https://x.com/itsolelehmann/status/2127860599531213063"
+        },
+        "gregisenberg": {
+          "handle": "@gregisenberg",
+          "name": "GREG ISENBERG",
+          "hits": 2,
+          "best": 88998,
+          "total": 120261,
+          "best_url": "https://x.com/gregisenberg/status/2127583478761836574"
+        },
+        "businessbarista": {
+          "handle": "@businessbarista",
+          "name": "Alex Lieberman",
+          "hits": 2,
+          "best": 26546,
+          "total": 48302,
+          "best_url": "https://x.com/businessbarista/status/2127775646319276244"
+        },
+        "danshipper": {
+          "handle": "@danshipper",
+          "name": "Dan Shipper",
+          "hits": 1,
+          "best": 23534,
+          "total": 23534,
+          "best_url": "https://x.com/danshipper/status/2127563872374796323"
+        },
+        "ryangrowthh": {
+          "handle": "@ryangrowthh",
+          "name": "Ryan",
+          "hits": 4,
+          "best": 22919,
+          "total": 55021,
+          "best_url": "https://x.com/ryangrowthh/status/2127790826881491124"
+        },
+        "exm7777": {
+          "handle": "@EXM7777",
+          "name": "Machina",
+          "hits": 2,
+          "best": 22501,
+          "total": 37723,
+          "best_url": "https://x.com/EXM7777/status/2127764737677205845"
+        },
+        "tibo_maker": {
+          "handle": "@tibo_maker",
+          "name": "Tibo",
+          "hits": 2,
+          "best": 18382,
+          "total": 26671,
+          "best_url": "https://x.com/tibo_maker/status/2127711826783658288"
+        },
+        "eptwts": {
+          "handle": "@eptwts",
+          "name": "EP",
+          "hits": 2,
+          "best": 17196,
+          "total": 22374,
+          "best_url": "https://x.com/eptwts/status/2127787510453461317"
+        },
+        "trace_cohen": {
+          "handle": "@Trace_Cohen",
+          "name": "Trace Cohen",
+          "hits": 1,
+          "best": 13908,
+          "total": 13908,
+          "best_url": "https://x.com/Trace_Cohen/status/2127825747394052369"
+        },
+        "iksly2": {
+          "handle": "@iksly2",
+          "name": "Kemi",
+          "hits": 1,
+          "best": 12328,
+          "total": 12328,
+          "best_url": "https://x.com/iksly2/status/2127794398708785641"
+        },
+        "pmitu": {
+          "handle": "@pmitu",
+          "name": "Paul Mit",
+          "hits": 2,
+          "best": 10846,
+          "total": 21454,
+          "best_url": "https://x.com/pmitu/status/2127722628387672171"
+        },
+        "orenmeetsworld": {
+          "handle": "@orenmeetsworld",
+          "name": "Oren John",
+          "hits": 2,
+          "best": 9735,
+          "total": 17811,
+          "best_url": "https://x.com/orenmeetsworld/status/2127575940473729296"
+        },
+        "petergyang": {
+          "handle": "@petergyang",
+          "name": "Peter Yang",
+          "hits": 3,
+          "best": 9298,
+          "total": 22513,
+          "best_url": "https://x.com/petergyang/status/2127542229313196080"
+        },
+        "rubenhassid": {
+          "handle": "@rubenhassid",
+          "name": "Ruben Hassid",
+          "hits": 1,
+          "best": 8823,
+          "total": 8823,
+          "best_url": "https://x.com/rubenhassid/status/2127659357668266280"
+        },
+        "rileybrown": {
+          "handle": "@rileybrown",
+          "name": "Riley Brown",
+          "hits": 2,
+          "best": 8304,
+          "total": 16411,
+          "best_url": "https://x.com/rileybrown/status/2127555709181264340"
+        },
+        "codyschneider": {
+          "handle": "@codyschneider",
+          "name": "Cody Schneider",
+          "hits": 1,
+          "best": 6908,
+          "total": 6908,
+          "best_url": "https://x.com/codyschneider/status/2127764719935029279"
+        },
+        "jamesoncamp": {
+          "handle": "@JamesonCamp",
+          "name": "James Camp 🛠,🛠",
+          "hits": 2,
+          "best": 6163,
+          "total": 12172,
+          "best_url": "https://x.com/JamesonCamp/status/2127869814693908906"
+        },
+        "aiedge_": {
+          "handle": "@aiedge_",
+          "name": "AI Edge",
+          "hits": 1,
+          "best": 6010,
+          "total": 6010,
+          "best_url": "https://x.com/aiedge_/status/2127613678258466968"
+        },
+        "alexcooldev": {
+          "handle": "@alexcooldev",
+          "name": "Alex Nguyen",
+          "hits": 1,
+          "best": 5078,
+          "total": 5078,
+          "best_url": "https://x.com/alexcooldev/status/2127810943937925340"
+        },
+        "av1dlive": {
+          "handle": "@Av1dlive",
+          "name": "Avid",
+          "hits": 1,
+          "best": 5000,
+          "total": 5000,
+          "best_url": "https://x.com/Av1dlive/status/2127811888876822840"
+        },
+        "vibemarketer_": {
+          "handle": "@VibeMarketer_",
+          "name": "J.B.",
+          "hits": 1,
+          "best": 29805,
+          "total": 29805,
+          "best_url": "https://x.com/VibeMarketer_/status/2127767442130944446"
+        }
+      }
     }
   }
 }
