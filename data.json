@@ -167,14 +167,14 @@
    "original_en": "Shopify themes won't survive this.\n\nno theme. no developer. no product grid. completely built by AI in one prompt\n\nonline shopping is about to get fun again.\n\nlink in the comments\n\nmade on @EnterProAI #EnterCreator #EnterPro https://t.co/SAVyRylq26",
    "media": "video",
    "board_rank": 4,
-   "draft_en": "a full online store built by AI from one prompt, skipping the theme, the developer and the product grid entirely\n\nthe whole Shopify theme stack won't survive this\n\nshopping online is about to feel fun again\n\nbuilt on @EnterProAI, link in the comments",
+   "draft_en": "a full online store built by AI from one prompt, skipping the theme, the developer and the product grid entirely\n\nthe whole Shopify theme stack won't survive this\n\nshopping online is about to feel fun again\n\nthe store in the demo was made on @EnterProAI, link in the comments",
    "draft_keywords": [
     "stack"
    ],
    "draft_check": {
     "rules": "v4",
-    "g4_overlap": 0.025,
-    "word_overlap": 0.667,
+    "g4_overlap": 0.022,
+    "word_overlap": 0.636,
     "max_copied_run": 4
    },
    "top10_rank": 4,
@@ -214,15 +214,15 @@
    "original_en": "How to go viral (without getting lucky)\n\n@victorgu0 has gotten 2 billion views, and in this episode of @startupideaspod he explains how he uses AI agents, Claude and common sense to do it.\n\nIt's the clearest explanation of going viral I've ever heard https://t.co/XfQqMB4SMc",
    "media": "video",
    "board_rank": 5,
-   "draft_en": "how to go viral without relying on luck: AI agents, Claude and plain common sense\n\nthe clearest breakdown of it I know is the @startupideaspod episode where @victorgu0 walks through how he got to 2 billion views",
+   "draft_en": "how to go viral without relying on luck: AI agents, Claude and plain common sense\n\nthat combo alone is enough for 2 billion views, no lucky break required, and it's the clearest way I know to explain going viral",
    "draft_keywords": [
     "AI agents",
     "Claude"
    ],
    "draft_check": {
     "rules": "v4",
-    "g4_overlap": 0.088,
-    "word_overlap": 0.667,
+    "g4_overlap": 0.083,
+    "word_overlap": 0.5,
     "max_copied_run": 5
    },
    "top10_rank": 5,
@@ -63892,8 +63892,8 @@
    {
     "name": "agent swarms in Google Antigravity",
     "keywords": [
-     "AI agents",
      "Gemini",
+     "AI agents",
      "Google Antigravity"
     ],
     "posts_24h": 10,
